@@ -1,45 +1,7 @@
 {
-  "last_updated": "22/11/2026 06:12",
-  "total_count": 18,
+  "last_updated": "29/11/2026 06:53",
+  "total_count": 14,
   "products": [
-    {
-      "id": "mi_1305",
-      "store": "Mi-IL",
-      "title": "שואב אבק שוטף רובוטי שיאומי דגם Xiaomi Robot Vacuum  S10 Plus - תצוגה",
-      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-s10plus-t",
-      "image": "https://www.mi-il.co.il/images/site/products/ea6908af-0cdc-47fc-b69c-a6309bc5118b.jpg",
-      "price": 699,
-      "price_formatted": "₪699",
-      "type": "robot",
-      "in_stock": true,
-      "is_mopping": true,
-      "is_cleaner_only": false,
-      "is_manual": false,
-      "is_robot": true,
-      "categories": [
-        "mopping",
-        "robot"
-      ]
-    },
-    {
-      "id": "mi_1333",
-      "store": "Mi-IL",
-      "title": "שואב אבק רובוטי שוטף שיאומי דגם Xiaomi Robot Vacuum S10T - תצוגה",
-      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-s10t-t",
-      "image": "https://www.mi-il.co.il/images/site/products/bf0cb02c-8616-473b-9b0b-c482b765ee44.jpg",
-      "price": 799,
-      "price_formatted": "₪799",
-      "type": "robot",
-      "in_stock": true,
-      "is_mopping": true,
-      "is_cleaner_only": false,
-      "is_manual": false,
-      "is_robot": true,
-      "categories": [
-        "mopping",
-        "robot"
-      ]
-    },
     {
       "id": "mi_1612",
       "store": "Mi-IL",
@@ -65,6 +27,44 @@
       "title": "שואב אבק שוטף רובוטי שיאומי דגם Xiaomi Robot Vacuum S20 Plus בצבע לבן - תצוגה",
       "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-s20plus-white-t",
       "image": "https://www.mi-il.co.il/images/site/products/eff77dcb-e507-431a-be55-f9ef0e933ac9.jpg",
+      "price": 799,
+      "price_formatted": "₪799",
+      "type": "robot",
+      "in_stock": true,
+      "is_mopping": true,
+      "is_cleaner_only": false,
+      "is_manual": false,
+      "is_robot": true,
+      "categories": [
+        "mopping",
+        "robot"
+      ]
+    },
+    {
+      "id": "mi_1305",
+      "store": "Mi-IL",
+      "title": "שואב אבק שוטף רובוטי שיאומי דגם Xiaomi Robot Vacuum  S10 Plus - תצוגה",
+      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-s10plus-t",
+      "image": "https://www.mi-il.co.il/images/site/products/ea6908af-0cdc-47fc-b69c-a6309bc5118b.jpg",
+      "price": 699,
+      "price_formatted": "₪699",
+      "type": "robot",
+      "in_stock": true,
+      "is_mopping": true,
+      "is_cleaner_only": false,
+      "is_manual": false,
+      "is_robot": true,
+      "categories": [
+        "mopping",
+        "robot"
+      ]
+    },
+    {
+      "id": "mi_1333",
+      "store": "Mi-IL",
+      "title": "שואב אבק רובוטי שוטף שיאומי דגם Xiaomi Robot Vacuum S10T - תצוגה",
+      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-s10t-t",
+      "image": "https://www.mi-il.co.il/images/site/products/bf0cb02c-8616-473b-9b0b-c482b765ee44.jpg",
       "price": 799,
       "price_formatted": "₪799",
       "type": "robot",
@@ -258,83 +258,6 @@
       "image": "https://aicdn.speedsize.com/fee5b19f-33c6-4657-a924-0b2d0f188844/https://d3m9l0v76dty0.cloudfront.net/system/photos/16431046/show/5090856496e88038aef36bc82a14e462.jpg",
       "price": 3790,
       "price_formatted": "₪3,790",
-      "type": "robot",
-      "in_stock": true,
-      "is_mopping": true,
-      "is_cleaner_only": false,
-      "is_manual": false,
-      "is_robot": true,
-      "categories": [
-        "mopping",
-        "robot"
-      ]
-    },
-    {
-      "id": "ron_0",
-      "store": "Ronlight",
-      "title": "שואב אבק ומקרצף רובוטי עם תחנת ניקוי עצמי Yeedi Mop Station מחודש",
-      "url": "https://www.ronlight.co.il/product/%d7%a9%d7%95%d7%90%d7%91-%d7%90%d7%91%d7%a7-%d7%95%d7%9e%d7%a7%d7%a8%d7%a6%d7%a3-%d7%a8%d7%95%d7%91%d7%95%d7%98%d7%99-%d7%a2%d7%9d-%d7%aa%d7%97%d7%a0%d7%aa-%d7%a0%d7%99%d7%a7%d7%95%d7%99-%d7%a2%d7%a6/",
-      "image": "https://www.ronlight.co.il/wp-content/uploads/2024/04/Mop-station-in-high-resolution-300x300.jpg",
-      "price": 1609,
-      "price_formatted": "₪1,609",
-      "type": "robot",
-      "in_stock": true,
-      "is_mopping": true,
-      "is_cleaner_only": false,
-      "is_manual": false,
-      "is_robot": true,
-      "categories": [
-        "mopping",
-        "robot"
-      ]
-    },
-    {
-      "id": "ron_1",
-      "store": "Ronlight",
-      "title": "2 ב-1 שואב רובוטי ושואב אלחוטי ECOVACS DEEBOT X2 COMBO מחודש",
-      "url": "https://www.ronlight.co.il/product/2-%d7%91-1-%d7%a9%d7%95%d7%90%d7%91-%d7%a8%d7%95%d7%91%d7%95%d7%98%d7%99-%d7%95%d7%a9%d7%95%d7%90%d7%91-%d7%90%d7%9c%d7%97%d7%95%d7%98%d7%99-ecovacs-deebot-x2-combo-%d7%9e%d7%97%d7%95%d7%93%d7%a9/",
-      "image": "https://www.ronlight.co.il/wp-content/uploads/2024/05/ECOVACS-X2-COMBO-2-300x300.jpg",
-      "price": 899,
-      "price_formatted": "₪899",
-      "type": "robot",
-      "in_stock": false,
-      "is_mopping": true,
-      "is_cleaner_only": false,
-      "is_manual": true,
-      "is_robot": true,
-      "categories": [
-        "mopping",
-        "manual",
-        "robot"
-      ]
-    },
-    {
-      "id": "ron_2",
-      "store": "Ronlight",
-      "title": "שואב אבק ושוטף רובוטי ECOVACS DEEBOT T9 מחודש",
-      "url": "https://www.ronlight.co.il/product/%d7%a9%d7%95%d7%90%d7%91-%d7%90%d7%91%d7%a7-%d7%95%d7%a9%d7%95%d7%98%d7%a3-%d7%a8%d7%95%d7%91%d7%95%d7%98%d7%99-ecovacs-deebot-t9-%d7%9e%d7%97%d7%95%d7%93%d7%a9/",
-      "image": "https://www.ronlight.co.il/wp-content/uploads/2024/04/DEEBOT-T9_Left-with-OZMO-Pro-300x300.jpg",
-      "price": 499,
-      "price_formatted": "₪499",
-      "type": "robot",
-      "in_stock": true,
-      "is_mopping": true,
-      "is_cleaner_only": false,
-      "is_manual": false,
-      "is_robot": true,
-      "categories": [
-        "mopping",
-        "robot"
-      ]
-    },
-    {
-      "id": "ron_3",
-      "store": "Ronlight",
-      "title": "שואב אבק רובוטי שוטף ומקרצף Yeedi Floor3 מחודש",
-      "url": "https://www.ronlight.co.il/product/%d7%a9%d7%95%d7%90%d7%91-%d7%90%d7%91%d7%a7-%d7%a8%d7%95%d7%91%d7%95%d7%98%d7%99-%d7%a9%d7%95%d7%98%d7%a3-%d7%95%d7%9e%d7%a7%d7%a8%d7%a6%d7%a3-yeedi-floor3-%d7%9e%d7%97%d7%95%d7%93%d7%a9/",
-      "image": "https://www.ronlight.co.il/wp-content/uploads/2024/04/02-yeedi-Floor-3-300x300.jpg",
-      "price": 499,
-      "price_formatted": "₪499",
       "type": "robot",
       "in_stock": true,
       "is_mopping": true,
