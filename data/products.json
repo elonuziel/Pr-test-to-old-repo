@@ -1,7 +1,26 @@
 {
-  "last_updated": "06/12/2026 06:58",
-  "total_count": 9,
+  "last_updated": "13/12/2026 12:56",
+  "total_count": 15,
   "products": [
+    {
+      "id": "mi_1165",
+      "store": "Mi-IL",
+      "title": "שואב אבק רובוטי שוטף שיאומי דגם Robot Vacuum X10 - תצוגה",
+      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-x10-ot",
+      "image": "https://www.mi-il.co.il/images/site/products/05eeee16-1291-4f1f-ad3d-445b537ce61b.jpg",
+      "price": 949,
+      "price_formatted": "₪949",
+      "type": "robot",
+      "in_stock": true,
+      "is_mopping": true,
+      "is_cleaner_only": false,
+      "is_manual": false,
+      "is_robot": true,
+      "categories": [
+        "mopping",
+        "robot"
+      ]
+    },
     {
       "id": "mi_1333",
       "store": "Mi-IL",
@@ -22,6 +41,44 @@
       ]
     },
     {
+      "id": "mi_1577",
+      "store": "Mi-IL",
+      "title": "שואב אבק רובוטי שוטף שיאומי דגם Xiaomi Robot Vacuum E10 - תצוגה",
+      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-e10-ot",
+      "image": "https://www.mi-il.co.il/images/site/products/e9334226-5ede-4dd7-baba-998af0a8573b.jpg",
+      "price": 499,
+      "price_formatted": "₪499",
+      "type": "robot",
+      "in_stock": true,
+      "is_mopping": true,
+      "is_cleaner_only": false,
+      "is_manual": false,
+      "is_robot": true,
+      "categories": [
+        "mopping",
+        "robot"
+      ]
+    },
+    {
+      "id": "mi_1615",
+      "store": "Mi-IL",
+      "title": "שואב אבק שוטף רובוטי שיאומי דגם Xiaomi Robot Vacuum S20 בצבע שחור - תצוגה",
+      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-s20-black-ot",
+      "image": "https://www.mi-il.co.il/images/site/products/64e1d863-30fc-4b1d-ae6a-735d8bedaddc.jpg",
+      "price": 699,
+      "price_formatted": "₪699",
+      "type": "robot",
+      "in_stock": true,
+      "is_mopping": true,
+      "is_cleaner_only": false,
+      "is_manual": false,
+      "is_robot": true,
+      "categories": [
+        "mopping",
+        "robot"
+      ]
+    },
+    {
       "id": "mi_1612",
       "store": "Mi-IL",
       "title": "שואב שוטף אלחוטי נטען שיאומי Xiaomi Truclean W20 Wet Dry Vacuum - תצוגה",
@@ -29,6 +86,63 @@
       "image": "https://www.mi-il.co.il/images/site/products/db3cde19-c2a6-42d7-a5a2-bcd54742f402.jpg",
       "price": 799,
       "price_formatted": "₪799",
+      "type": "handheld",
+      "in_stock": true,
+      "is_mopping": true,
+      "is_cleaner_only": false,
+      "is_manual": true,
+      "is_robot": false,
+      "categories": [
+        "mopping",
+        "manual"
+      ]
+    },
+    {
+      "id": "mi_1167",
+      "store": "Mi-IL",
+      "title": "שואב אבק שוטף רובוטי שיאומי דגם Robot Vacuum X10 Plus - תצוגה",
+      "url": "https://www.mi-il.co.il/product/xiaomi-robot-vacuum-x10-plus-ot",
+      "image": "https://www.mi-il.co.il/images/site/products/05eeee16-1291-4f1f-ad3d-445b537ce61b.jpg",
+      "price": 999,
+      "price_formatted": "₪999",
+      "type": "robot",
+      "in_stock": true,
+      "is_mopping": true,
+      "is_cleaner_only": false,
+      "is_manual": false,
+      "is_robot": true,
+      "categories": [
+        "mopping",
+        "robot"
+      ]
+    },
+    {
+      "id": "mi_1611",
+      "store": "Mi-IL",
+      "title": "שואב אבק אלחוטי נטען דגם Xiaomi Vacuum Cleaner Vacuum G20 Max - תצוגה",
+      "url": "https://www.mi-il.co.il/product/xiaomi-vacuum-cleaner-g20-max-t",
+      "image": "https://www.mi-il.co.il/images/site/products/43503663-97e4-4c34-8fb3-0cec7a76fbfc.jpg",
+      "price": 799,
+      "price_formatted": "₪799",
+      "type": "handheld",
+      "in_stock": true,
+      "is_mopping": false,
+      "is_cleaner_only": true,
+      "is_manual": true,
+      "is_robot": false,
+      "categories": [
+        "cleaners",
+        "manual"
+      ]
+    },
+    {
+      "id": "mi_1633",
+      "store": "Mi-IL",
+      "title": "שואב אבק אלחוטי נטען שוטף דגם Mi Vacuum Cleaner G10 Plus - תצוגה",
+      "url": "https://www.mi-il.co.il/product/mi-vacuum-cleaner-g10-plus-ot",
+      "image": "https://www.mi-il.co.il/images/site/products/22583f4d-1c4a-42f3-93d3-0ea4bb4c7ad8.png",
+      "price": 699,
+      "price_formatted": "₪699",
       "type": "handheld",
       "in_stock": true,
       "is_mopping": true,
